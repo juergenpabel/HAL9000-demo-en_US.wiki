@@ -1,7 +1,7 @@
 # No connection to host
 
 ## Context
-The microcontroller (with the display) can't establish a data connection to the host (Linux). The firmware on the microcontroller waits until after its boot-up process (showing the animations) is completed and than it shows this error message if no serial connection has been established.
+This error is reported by the  microcontroller (with the display) when it can't establish a data connection to the host (Linux). The firmware on the microcontroller waits until after its boot-up process (showing the animations) is completed and than it shows this error message if no serial connection has been established (or lost if it was established during startup).
 
 ## Possible causes
 Most likely the 'frontend' component isn't running on the host (Linux); or, it is running but can't access the Linux device `/dev/ttyHAL9000`, which represents the data connection via USB to the microcontroller.
